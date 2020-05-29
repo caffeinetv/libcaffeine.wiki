@@ -22,3 +22,4 @@
 `7z -othird_party/obsdeps x obsdeps.zip`
 5. Enter the scripts directory.
 6. Run `win-build.bat` and wait until all windows have disappeared.
+7. Open either the 32-bit solution at `build32/libcaffeine.sln` or 64-bit solution at `build64/libcaffeine.sln`. To rebuild both for changes, just run the `win-build.bat` again.
