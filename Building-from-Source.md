@@ -8,7 +8,7 @@
 * CMake (most recent version)
 * Either:
   * Visual Studio 2017 with [LLVM Compiler Toolchain Extension](https://marketplace.visualstudio.com/items?itemName=LLVMExtensions.llvm-toolchain) and [LLVM Tools](https://releases.llvm.org/)
-  * Visual Studio 2019 with Desktop C++ tools installed.
+  * Visual Studio 2019 with "Desktop development with C++" selected and "C++ Clang tools for Windows" installed.
 * 7-Zip or a 7z compatible Archiver
 
 ### Steps (with helper script)
