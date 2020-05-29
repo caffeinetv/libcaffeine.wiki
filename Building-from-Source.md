@@ -28,15 +28,11 @@
 1. Follow steps 1 to 4 from the above.
 2. To configure the project, run the following commands from the repository root:
     * If you are using Visual Studio 2019:  
-```
-cmake -H. -Bbuild32 -G "Visual Studio 16 2019" -A "Win32" -T "ClangCL" -D WEBRTC_ROOT_DIR="third_party/webrtc" -D DepsPath="third_party/obsdeps/win32" -D BUILD_TESTING=OFF -Dlibcaffeine_BuildTests=OFF
-cmake -H. -Bbuild64 -G "Visual Studio 16 2019" -A "x64" -T "ClangCL" -D WEBRTC_ROOT_DIR="third_party/webrtc" -D DepsPath="third_party/obsdeps/win64" -D BUILD_TESTING=OFF -Dlibcaffeine_BuildTests=OFF
-```
+    `cmake -H. -Bbuild32 -G "Visual Studio 16 2019" -A "Win32" -T "ClangCL" -D WEBRTC_ROOT_DIR="third_party/webrtc" -D DepsPath="third_party/obsdeps/win32" -D BUILD_TESTING=OFF -Dlibcaffeine_BuildTests=OFF`  
+    `cmake -H. -Bbuild64 -G "Visual Studio 16 2019" -A "x64" -T "ClangCL" -D WEBRTC_ROOT_DIR="third_party/webrtc" -D DepsPath="third_party/obsdeps/win64" -D BUILD_TESTING=OFF -Dlibcaffeine_BuildTests=OFF`
     * If you are using Visual Studio 2017:  
-```
-cmake -H. -Bbuild32 -G "Visual Studio 15 2017 Win32"  -T "LLVM" -D WEBRTC_ROOT_DIR="third_party/webrtc" -D DepsPath="third_party/obsdeps/win32" -D BUILD_TESTING=OFF -Dlibcaffeine_BuildTests=OFF
-cmake -H. -Bbuild64 -G "Visual Studio 15 2017 x64"  -T "LLVM" -D WEBRTC_ROOT_DIR="third_party/webrtc" -D DepsPath="third_party/obsdeps/win64" -D BUILD_TESTING=OFF -Dlibcaffeine_BuildTests=OFF
-```
+    `cmake -H. -Bbuild32 -G "Visual Studio 15 2017 Win32"  -T "LLVM" -D WEBRTC_ROOT_DIR="third_party/webrtc" -D DepsPath="third_party/obsdeps/win32" -D BUILD_TESTING=OFF -Dlibcaffeine_BuildTests=OFF`  
+    `cmake -H. -Bbuild64 -G "Visual Studio 15 2017 x64"  -T "LLVM" -D WEBRTC_ROOT_DIR="third_party/webrtc" -D DepsPath="third_party/obsdeps/win64" -D BUILD_TESTING=OFF -Dlibcaffeine_BuildTests=OFF`
 3. You can now find the solution file at `build##/libcaffeine.sln`.
 4. Run either of the following commands to build for a specific bitness in the repository root:
     * 32-bit: `cmake --build build32 --config RelWithDebInfo`
